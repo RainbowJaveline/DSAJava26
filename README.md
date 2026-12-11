@@ -161,6 +161,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2149-rearrange-array-elements-by-sign](https://github.com/RainbowJaveline/DSAJava26/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/RainbowJaveline/DSAJava26/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/RainbowJaveline/DSAJava26/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
+| [2596-check-knight-tour-configuration](https://github.com/RainbowJaveline/DSAJava26/tree/master/2596-check-knight-tour-configuration) |
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/RainbowJaveline/DSAJava26/tree/master/2948-make-lexicographically-smallest-array-by-swapping-elements) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/RainbowJaveline/DSAJava26/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/RainbowJaveline/DSAJava26/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
@@ -362,6 +363,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0735-asteroid-collision](https://github.com/RainbowJaveline/DSAJava26/tree/master/0735-asteroid-collision) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/RainbowJaveline/DSAJava26/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2390-removing-stars-from-a-string](https://github.com/RainbowJaveline/DSAJava26/tree/master/2390-removing-stars-from-a-string) |
+| [2596-check-knight-tour-configuration](https://github.com/RainbowJaveline/DSAJava26/tree/master/2596-check-knight-tour-configuration) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/RainbowJaveline/DSAJava26/tree/master/3069-distribute-elements-into-two-arrays-i) |
 ## Union-Find
 |  |
@@ -565,6 +567,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0144-binary-tree-preorder-traversal](https://github.com/RainbowJaveline/DSAJava26/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/RainbowJaveline/DSAJava26/tree/master/0145-binary-tree-postorder-traversal) |
 | [0543-diameter-of-binary-tree](https://github.com/RainbowJaveline/DSAJava26/tree/master/0543-diameter-of-binary-tree) |
+| [2596-check-knight-tour-configuration](https://github.com/RainbowJaveline/DSAJava26/tree/master/2596-check-knight-tour-configuration) |
 | [3310-remove-methods-from-project](https://github.com/RainbowJaveline/DSAJava26/tree/master/3310-remove-methods-from-project) |
 ## Breadth-First Search
 |  |
@@ -573,6 +576,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0104-maximum-depth-of-binary-tree](https://github.com/RainbowJaveline/DSAJava26/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/RainbowJaveline/DSAJava26/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/RainbowJaveline/DSAJava26/tree/master/0112-path-sum) |
+| [2596-check-knight-tour-configuration](https://github.com/RainbowJaveline/DSAJava26/tree/master/2596-check-knight-tour-configuration) |
 | [3310-remove-methods-from-project](https://github.com/RainbowJaveline/DSAJava26/tree/master/3310-remove-methods-from-project) |
 ## Graph Theory
 |  |
@@ -666,6 +670,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0048-rotate-image](https://github.com/RainbowJaveline/DSAJava26/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/RainbowJaveline/DSAJava26/tree/master/0054-spiral-matrix) |
+| [2596-check-knight-tour-configuration](https://github.com/RainbowJaveline/DSAJava26/tree/master/2596-check-knight-tour-configuration) |
 ## Memoization
 |  |
 | ------- |
