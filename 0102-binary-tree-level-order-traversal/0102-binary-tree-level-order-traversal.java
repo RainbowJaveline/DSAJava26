@@ -20,19 +20,19 @@ class Solution {
         }
         List<List<Integer>> answer = new ArrayList<>();
         Queue<TreeNode> q = new ArrayDeque<>();
-        q.add(root);
+        q.offer(root);
         while(!q.isEmpty()){
             int size = q.size();
             List<Integer> temp = new ArrayList<>(size);
             while(size--!=0){
-                TreeNode node = q.peek();
-                q.poll();
+                TreeNode node = q.poll();
+                
                 temp.add(node.val);
                 if(node.left != null){
-                    q.add(node.left);
+                    q.offer(node.left);
                 }
                 if(node.right != null){
-                    q.add(node.right);
+                    q.offer(node.right);
                 }
             }
             answer.add(temp);
