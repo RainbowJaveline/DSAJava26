@@ -69,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0350-intersection-of-two-arrays-ii](https://github.com/RainbowJaveline/DSAJava26/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0392-is-subsequence](https://github.com/RainbowJaveline/DSAJava26/tree/master/0392-is-subsequence) |
 | [0443-string-compression](https://github.com/RainbowJaveline/DSAJava26/tree/master/0443-string-compression) |
+| [0653-two-sum-iv-input-is-a-bst](https://github.com/RainbowJaveline/DSAJava26/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0658-find-k-closest-elements](https://github.com/RainbowJaveline/DSAJava26/tree/master/0658-find-k-closest-elements) |
 | [0876-middle-of-the-linked-list](https://github.com/RainbowJaveline/DSAJava26/tree/master/0876-middle-of-the-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/RainbowJaveline/DSAJava26/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
@@ -201,6 +202,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0442-find-all-duplicates-in-an-array](https://github.com/RainbowJaveline/DSAJava26/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0496-next-greater-element-i](https://github.com/RainbowJaveline/DSAJava26/tree/master/0496-next-greater-element-i) |
 | [0560-subarray-sum-equals-k](https://github.com/RainbowJaveline/DSAJava26/tree/master/0560-subarray-sum-equals-k) |
+| [0653-two-sum-iv-input-is-a-bst](https://github.com/RainbowJaveline/DSAJava26/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0692-top-k-frequent-words](https://github.com/RainbowJaveline/DSAJava26/tree/master/0692-top-k-frequent-words) |
 | [1331-rank-transform-of-an-array](https://github.com/RainbowJaveline/DSAJava26/tree/master/1331-rank-transform-of-an-array) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/RainbowJaveline/DSAJava26/tree/master/1358-number-of-substrings-containing-all-three-characters) |
@@ -572,6 +574,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/RainbowJaveline/DSAJava26/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/RainbowJaveline/DSAJava26/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/RainbowJaveline/DSAJava26/tree/master/0543-diameter-of-binary-tree) |
+| [0653-two-sum-iv-input-is-a-bst](https://github.com/RainbowJaveline/DSAJava26/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [2596-check-knight-tour-configuration](https://github.com/RainbowJaveline/DSAJava26/tree/master/2596-check-knight-tour-configuration) |
 | [3310-remove-methods-from-project](https://github.com/RainbowJaveline/DSAJava26/tree/master/3310-remove-methods-from-project) |
 ## Breadth-First Search
@@ -586,6 +589,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0111-minimum-depth-of-binary-tree](https://github.com/RainbowJaveline/DSAJava26/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/RainbowJaveline/DSAJava26/tree/master/0112-path-sum) |
 | [0226-invert-binary-tree](https://github.com/RainbowJaveline/DSAJava26/tree/master/0226-invert-binary-tree) |
+| [0653-two-sum-iv-input-is-a-bst](https://github.com/RainbowJaveline/DSAJava26/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [2596-check-knight-tour-configuration](https://github.com/RainbowJaveline/DSAJava26/tree/master/2596-check-knight-tour-configuration) |
 | [3310-remove-methods-from-project](https://github.com/RainbowJaveline/DSAJava26/tree/master/3310-remove-methods-from-project) |
 ## Graph Theory
@@ -643,6 +647,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/RainbowJaveline/DSAJava26/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/RainbowJaveline/DSAJava26/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/RainbowJaveline/DSAJava26/tree/master/0543-diameter-of-binary-tree) |
+| [0653-two-sum-iv-input-is-a-bst](https://github.com/RainbowJaveline/DSAJava26/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0700-search-in-a-binary-search-tree](https://github.com/RainbowJaveline/DSAJava26/tree/master/0700-search-in-a-binary-search-tree) |
 ## Binary Tree
 |  |
@@ -663,6 +668,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/RainbowJaveline/DSAJava26/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/RainbowJaveline/DSAJava26/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/RainbowJaveline/DSAJava26/tree/master/0543-diameter-of-binary-tree) |
+| [0653-two-sum-iv-input-is-a-bst](https://github.com/RainbowJaveline/DSAJava26/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0700-search-in-a-binary-search-tree](https://github.com/RainbowJaveline/DSAJava26/tree/master/0700-search-in-a-binary-search-tree) |
 ## DP on Trees
 |  |
@@ -741,5 +747,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/RainbowJaveline/DSAJava26/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
+| [0653-two-sum-iv-input-is-a-bst](https://github.com/RainbowJaveline/DSAJava26/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0700-search-in-a-binary-search-tree](https://github.com/RainbowJaveline/DSAJava26/tree/master/0700-search-in-a-binary-search-tree) |
 <!---LeetCode Topics End-->
