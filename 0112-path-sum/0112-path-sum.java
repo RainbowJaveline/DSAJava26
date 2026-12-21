@@ -14,37 +14,27 @@
  * }
  */
 class Solution {
+    boolean res = false;
     public boolean hasPathSum(TreeNode root, int targetSum) {
-        //post-order traversal try karna chaiye
-        if(root == null) return false;
-        Stack<TreeNode> st = new Stack<>();
-        Stack<Integer> sums = new Stack<>();
-
-        st.push(root);
-        sums.push(root.val);
-
-        while (!st.isEmpty()) {
-            TreeNode node = st.pop();
-            int currSum = sums.pop();
-
-            // Leaf node
-            if (node.left == null && node.right == null) {
-                if (currSum == targetSum) {
-                    return true;
-                }
+        if(root == null) {
+            return false;
+        }
+        helper(root , targetSum , 0);
+        return res;
+    }
+    public void helper(TreeNode root , int targetSum , int sum) {
+        if(root == null) return;
+        sum += root.val;
+        if(root.left == null && root.right == null){
+            if(targetSum == sum){
+                res = true;
             }
-
-            if (node.right != null) {
-                st.push(node.right);
-                sums.push(currSum + node.right.val);
-            }
-
-            if (node.left != null) {
-                st.push(node.left);
-                sums.push(currSum + node.left.val);
-            }
+            return;
         }
 
-        return false;
+        helper(root.left , targetSum , sum);
+        helper(root.right , targetSum , sum);
+
+        return;
     }
 }
