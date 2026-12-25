@@ -25,20 +25,20 @@ class Solution {
             int size = q.size();
             double avg = 0;
             double sum = 0;
-            double count = 0;
-            while(size-- > 0){
-            TreeNode node = q.poll();
-            sum += node.val;
-            count++;
-            if(node.left != null){
-                q.offer(node.left);
+            // double count = 0;
+            for(int i=0 ; i<size ; i++){
+                TreeNode node = q.poll();
+                sum += node.val;
+                // count++;
+                if(node.left != null){
+                    q.offer(node.left);
+                }
+                if(node.right!=null){
+                    q.offer(node.right);
+                }
             }
-            if(node.right!=null){
-                q.offer(node.right);
-            }
-        }
-        avg = (sum) / count;
-        answer.add(avg);
+            avg = (sum) / size;
+            answer.add(avg);
         }
 
         return answer;
