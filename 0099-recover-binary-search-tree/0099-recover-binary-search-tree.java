@@ -20,12 +20,13 @@ class Solution {
     TreeNode wrong22 = null;
     TreeNode prev = null;
     public void recoverTree(TreeNode root) {
+        wrong1 = wrong2 = wrong21 = wrong22 = prev = null;
         inorder(root);
-        if(wrong1 != null && wrong2 != null && wrong21 != null && wrong22 != null){
+        if(wrong21 != null){
                 int temp = wrong1.val;
                 wrong1.val = wrong22.val;
                 wrong22.val = temp;
-        }else if( wrong1 != null && wrong2 != null) {
+        }else if( wrong1 != null) {
             int temp = wrong1.val;
             wrong1.val = wrong2.val;
             wrong2.val = temp;
@@ -40,10 +41,10 @@ class Solution {
         if(prev == null){
             prev = root;
         }else{
-            if(prev.val >= root.val && wrong1 == null && wrong2 == null){
+            if(prev.val > root.val && wrong1 == null && wrong2 == null){
                 wrong1 = prev;
                 wrong2 = root;
-            }else if ( prev.val >= root.val && wrong1 != null && wrong2 != null){
+            }else if ( prev.val > root.val && wrong1 != null && wrong2 != null){
                 wrong21 = prev;
                 wrong22 = root;
             }
