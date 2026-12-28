@@ -100,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0084-largest-rectangle-in-histogram](https://github.com/RainbowJaveline/DSAJava26/tree/master/0084-largest-rectangle-in-histogram) |
 | [0088-merge-sorted-array](https://github.com/RainbowJaveline/DSAJava26/tree/master/0088-merge-sorted-array) |
 | [0090-subsets-ii](https://github.com/RainbowJaveline/DSAJava26/tree/master/0090-subsets-ii) |
+| [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/RainbowJaveline/DSAJava26/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0128-longest-consecutive-sequence](https://github.com/RainbowJaveline/DSAJava26/tree/master/0128-longest-consecutive-sequence) |
 | [0139-word-break](https://github.com/RainbowJaveline/DSAJava26/tree/master/0139-word-break) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/RainbowJaveline/DSAJava26/tree/master/0153-find-minimum-in-rotated-sorted-array) |
@@ -183,6 +184,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/RainbowJaveline/DSAJava26/tree/master/0013-roman-to-integer) |
 | [0041-first-missing-positive](https://github.com/RainbowJaveline/DSAJava26/tree/master/0041-first-missing-positive) |
 | [0076-minimum-window-substring](https://github.com/RainbowJaveline/DSAJava26/tree/master/0076-minimum-window-substring) |
+| [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/RainbowJaveline/DSAJava26/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0128-longest-consecutive-sequence](https://github.com/RainbowJaveline/DSAJava26/tree/master/0128-longest-consecutive-sequence) |
 | [0138-copy-list-with-random-pointer](https://github.com/RainbowJaveline/DSAJava26/tree/master/0138-copy-list-with-random-pointer) |
 | [0139-word-break](https://github.com/RainbowJaveline/DSAJava26/tree/master/0139-word-break) |
@@ -351,6 +353,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Divide and Conquer
 |  |
 | ------- |
+| [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/RainbowJaveline/DSAJava26/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0148-sort-list](https://github.com/RainbowJaveline/DSAJava26/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/RainbowJaveline/DSAJava26/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/RainbowJaveline/DSAJava26/tree/master/0215-kth-largest-element-in-an-array) |
@@ -647,6 +650,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0102-binary-tree-level-order-traversal](https://github.com/RainbowJaveline/DSAJava26/tree/master/0102-binary-tree-level-order-traversal) |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/RainbowJaveline/DSAJava26/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/RainbowJaveline/DSAJava26/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/RainbowJaveline/DSAJava26/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/RainbowJaveline/DSAJava26/tree/master/0107-binary-tree-level-order-traversal-ii) |
 | [0110-balanced-binary-tree](https://github.com/RainbowJaveline/DSAJava26/tree/master/0110-balanced-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/RainbowJaveline/DSAJava26/tree/master/0111-minimum-depth-of-binary-tree) |
@@ -674,6 +678,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0102-binary-tree-level-order-traversal](https://github.com/RainbowJaveline/DSAJava26/tree/master/0102-binary-tree-level-order-traversal) |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/RainbowJaveline/DSAJava26/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/RainbowJaveline/DSAJava26/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/RainbowJaveline/DSAJava26/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/RainbowJaveline/DSAJava26/tree/master/0107-binary-tree-level-order-traversal-ii) |
 | [0110-balanced-binary-tree](https://github.com/RainbowJaveline/DSAJava26/tree/master/0110-balanced-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/RainbowJaveline/DSAJava26/tree/master/0111-minimum-depth-of-binary-tree) |
