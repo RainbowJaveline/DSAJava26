@@ -15,16 +15,17 @@
  */
 class Solution {
     List<Integer> listNum = new ArrayList<>();
+    int idx = 0;
     public int kthSmallest(TreeNode root, int k) {
-        inorder(root);
-        return listNum.get(k-1);
-    }
-    public void inorder(TreeNode root) {
         if(root == null){
-            return;
+            return 0;
         }        
-        inorder(root.left);
-        listNum.add(root.val);
-        inorder(root.right);
+        int leftAns = kthSmallest(root.left , k);
+        idx+=1;
+        if(k == idx){
+            return root.val;
+        }
+        int rightAns = kthSmallest(root.right , k);
+        return leftAns>0 ? leftAns : rightAns;
     }
 }
